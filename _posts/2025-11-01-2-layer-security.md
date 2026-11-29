@@ -4,6 +4,8 @@ title: "2-layer security"
 date: 2025-11-01 12:00:00 +0700
 categories: [DFIR]
 tags: [CTF,DFIR Labs, Malware Analyst]
+image:
+  path: /assets/img/posts/dfir_labs.png
 ---
 
 Description
