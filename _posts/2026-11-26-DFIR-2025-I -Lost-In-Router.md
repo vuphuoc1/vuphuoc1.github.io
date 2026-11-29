@@ -4,6 +4,9 @@ title: "DFIR 2025 Ⅰ - Lost In Router"
 date: 2025-11-26 10:36:00 +0700
 categories: [DFIR]
 tags: [CTF,DFIR Labs, FTK Imager]
+image:
+  path: /assets/img/posts/lost-in-router.png
+  alt: DFIR 2025 I - Lost In Router
 ---
 
 
