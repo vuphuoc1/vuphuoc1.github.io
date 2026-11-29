@@ -19,7 +19,7 @@ Phần ba (cũng là phần cuối) của chuỗi DFIR 2025, nối tiếp ngay s
 
 - **Difficulty:** Insane
 - **Handout:** giống DFIR 2025 Ⅱ - fake news (`capture.pcapng` + memory dump)
-- **Flag format:** `r3ctfTF{...}`
+
 
 ## Q1: Malicious & hacked processes
 
@@ -536,4 +536,4 @@ Ghép cả 3 phần lại, chuỗi tấn công hoàn chỉnh như sau:
 2. **fake news:** nạn nhân truy cập trang nội bộ bị giả mạo, bị lừa tải bản "update Chrome" và chạy mã độc.
 3. **who is spyder:** mã độc sinh ra `chrome.exe` (PID 9020), sau đó cấy Loki C2 vào aDrive bằng cách thay `app.asar` bằng thư mục `resources\app`. Agent Loki (PID 7832) dùng Azure Blob Storage `cloud0984acv0udka54s78a` làm kênh C2, mã hoá AES-256-CBC với key/IV random nhưng lại gửi chúng qua HTTP trong metadata blob. Nhờ đó mình giải mã được và khôi phục từ memory các lệnh `pwd`, `env`, `cat esay_l0k1_N0_https`.
 
-Bài học rút ra: một backdoor nằm trong app hợp pháp rất khó phát hiện bằng cách nhìn danh sách process đơn thuần. Những chi tiết nhỏ như `--app-path` trỏ vào thư mục thay vì `app.asar` mới là manh mối quyết định.
+
