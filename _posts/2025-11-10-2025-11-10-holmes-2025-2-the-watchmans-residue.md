@@ -1,9 +1,12 @@
 ---
-title: "Holmes 2025 2 The Watchmans Residue Hack The Box"
+title: "Holmes 2025 2 The Watchmans Residue"
 date: 2025-11-10 12:00:00 +0700
 categories: [DFIR]
 tags: [Sherlock]
 render_with_liquid: false
+image:
+  path: /assets/img/posts/Holmes.jpg
+  alt: Holmes-2025-2-The-Watchmans-Residue 
 ---
 
 Sherlock Scenario
