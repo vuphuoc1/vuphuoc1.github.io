@@ -289,9 +289,8 @@ html.has-cursor textarea {
   #cursor-arrow, #cursor-glow { display: none; }
 }
 
-/* Ảnh bìa hiển thị đầy đủ, không bị cắt */
-#post-list .card .preview-img img,
-.post .preview-img img,
+/* Ảnh bìa hiển thị đầy đủ, không bị cắt (Home + trang bài viết) */
+.preview-img img,
 img.preview-img {
   object-fit: contain !important;
   background: #ffffff;
