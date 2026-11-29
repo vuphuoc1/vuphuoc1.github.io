@@ -5,6 +5,9 @@ categories: [Hack The Box]
 tags: [CTF, Malware Analyst,PCAP,Memory Dump]
 Difficulty: [Hard]
 render_with_liquid: false
+image:
+  path: /assets/img/posts/hackthebox.png
+  alt: Acknowledge_The_Corn
 ---
 
 Sau khi tải file về đề cung cấp cho mình 2 file , 1 file là pcap 1 file là memory dump của powershell
