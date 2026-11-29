@@ -5,6 +5,9 @@ date: 2025-11-07 12:00:00 +0700
 categories: [HackTheBox]
 tags: [CTF,DFIR Labs, Malware Analyst,Memory Dump]
 Difficulty: [Hard]
+image:
+  path: /assets/img/posts/hackthebox.png
+  alt: The_Art_of_capture
 ---
 
 Write-up: HTB — The Art of Capture
