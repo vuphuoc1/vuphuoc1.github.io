@@ -4,6 +4,8 @@ title: "Covid Crime Scenario"
 date: 2025-11-03 12:00:00 +0700
 categories: [DFIR]
 tags: [CTF,DFIR Labs, Malware Analyst,FTK Imager]
+image:
+  path: /assets/img/posts/dfir_labs.png
 ---
 
 Covid Crime Scenario
