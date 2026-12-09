@@ -26,7 +26,10 @@ SELECT datetime(v.visit_time/1000000-11644473600,'unixepoch') AS utc,
 FROM visits v JOIN urls u ON u.id = v.url
 ORDER BY v.visit_time;
 ```
-<img width="1512" height="799" alt="image" src="https://github.com/user-attachments/assets/3b02e871-20c6-4271-80b5-a2bcbf084b73" />
+<img width="1452" height="770" alt="image" src="https://github.com/user-attachments/assets/bd21fe68-4682-4720-988e-ebf426a08159" />
+
+<img width="1522" height="766" alt="image" src="https://github.com/user-attachments/assets/25d8bd43-75e4-40c4-8b6b-71bc1652f071" />
+
 
 
 Kết quả cho thấy dev truy cập **`http://internal.admin-portal.htb/`** (Corporate Dashboard) lúc `14:27:17 UTC` ngày 28/4/2026 — đây chính là Admin Portal bị nhắm tới. Vài phút sau, dev tự tìm kiếm *"why am I suddenly being logged out of my accounts?"* lúc `14:48:01 UTC` — xác nhận hiện tượng bị văng phiên bất thường mà kịch bản mô tả.
