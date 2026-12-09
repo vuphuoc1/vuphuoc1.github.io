@@ -439,9 +439,13 @@ location.href = "/";
 
 Vào mục **Security Vault** từ sidebar — đúng như gợi ý trong dashboard (*"The branch recovery keys are stored in the secure vault. Access requires a valid internal staff token."*) — mình thu được flag:
 
-<img width="1568" height="767" alt="image" src="https://github.com/user-attachments/assets/3af13cfd-29fe-48cc-8782-cceb2be02a40" />
+<img width="1912" height="976" alt="image" src="https://github.com/user-attachments/assets/9ef362ce-f783-4acd-bae7-da6e7b71b079" />
+
 
 
 ```
 HTB{dat_sn4ppy_c00kie_th13f_1337}
 ```
+
+<img width="1907" height="967" alt="image" src="https://github.com/user-attachments/assets/e0b1b5d9-81e5-48d0-80cf-5bf92e4a2f2b" />
+
